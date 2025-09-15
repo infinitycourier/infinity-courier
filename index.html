@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Infinity Courier Delivery Service</title>
+  <meta name="description" content="Fast, reliable, and trusted courier & logistics solutions worldwide.">
+  <meta property="og:title" content="Infinity Courier Delivery Service">
+  <meta property="og:description" content="Fast, reliable, and trusted courier & logistics solutions worldwide.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.png">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="/">Infinity Courier</a>
+      <nav class="nav">
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/admin.html">Admin</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Infinity Courier Delivery Service</h1>
+      <p>Trusted by many — Fast, Reliable, Global.</p>
+    </section>
+
+    <section class="tracking">
+      <h2>Create a shipment (admin or customer)</h2>
+      <form id="createForm" enctype="multipart/form-data">
+        <label>Shipper Name <input name="shipperName" required></label>
+        <label>Shipper Address <input name="shipperAddress" required></label>
+        <label>Shipper Phone <input name="shipperPhone" required></label>
+        <label>Shipper Photo <input type="file" name="shipperPhoto" accept="image/*"></label>
+
+        <label>Receiver Name <input name="receiverName" required></label>
+        <label>Receiver Address <input name="receiverAddress" required></label>
+        <label>Receiver Phone <input name="receiverPhone" required></label>
+        <label>Receiver Photo <input type="file" name="receiverPhoto" accept="image/*"></label>
+
+        <button type="submit" class="btn">Create Shipment</button>
+      </form>
+
+      <div id="createResult" class="create-result"></div>
+
+      <h3>Lookup by Tracking Number</h3>
+      <form id="lookupForm">
+        <label>Tracking Number <input name="tracking" required></label>
+        <button type="submit" class="btn">Lookup</button>
+      </form>
+
+      <div id="result"></div>
+    </section>
+
+    <section class="about">
+      <h2>About</h2>
+      <p>Infinity Courier Delivery Service provides fast, reliable shipping across the globe. Trusted by thousands.</p>
+    </section>
+  </main>
+  <script src="/client.js"></script>
+</body>
+</html>
